@@ -1,0 +1,5 @@
+jupyter
+numpy
+pandas
+matplotlib
+mlxtend==0.25.0
